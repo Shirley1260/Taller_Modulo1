@@ -70,13 +70,14 @@ El análisis se desarrolló en varias etapas:
 
 Para ejecutar este proyecto:
 
-1. Descargar o clonar el repositorio:https://github.com/Shirley1260/taller-modulo1.git
+1. Descargar o clonar el repositorio:
+   https://github.com/Shirley1260/taller-modulo1.git
 
-2. Abrir la carpeta en Visual Studio Code  
+3. Abrir la carpeta en Visual Studio Code  
 
-3. Abrir el archivo `taller_modulo1.ipynb`  
+4. Abrir el archivo `taller_modulo1.ipynb`  
 
-4. Ejecutar todas las celdas (Restart & Run All)  
+5. Ejecutar todas las celdas (Restart & Run All)  
 
 ---
 
