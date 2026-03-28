@@ -58,13 +58,26 @@ El análisis se desarrolló en varias etapas:
 - Se clasificaron los países en categorías: Alta, Media y Baja  
 - Se calcularon frecuencias y porcentajes de cada categoría  
 
-### 🔹 5. Análisis exploratorio
-- Se analizaron relaciones entre variables usando correlación  
-- Se evaluó la relación entre gasto en salud y esperanza de vida  
-- Se compararon indicadores entre diferentes regiones  
-- Se identificaron patrones y tendencias relevantes  
+### 🔹 5. Filtrado de datos
+ - Filtré países de América mostrando columnas clave  
+  - Conté países con esperanza de vida > 80 y revisé sus regiones  
+  - Calculé el promedio de mortalidad infantil en países de ingresos bajos  
+  - Conté países con vacunación > 90%   
+  - Uso de filtros (`df[...]`) y selección de columnas  
+  - Funciones básicas como `len()`, `mean()` y `value_counts()`  
 
----
+## 🔹 6. Creación de nuevas columnas
+- Se creó la columna `categoria_vida` aplicando la función `clasificar_esperanza_vida` sobre `esperanza_vida`.
+-  Se contó cuántos países caen en cada categoría (`value_counts()`).
+-  Se calculó el porcentaje que representa cada categoría (`value_counts(normalize=True) * 100`).
+
+##  🔹 7. Agrupaciones con `groupby()`
+- Se calculó la esperanza de vida promedio por región.
+- Se calculó el gasto en salud promedio por nivel de ingresos.
+- Se contó el número de países por región.
+- Se identificó la región con mayor y menor esperanza de vida promedio.
+
+
 
 ## ▶️ Cómo ejecutar el proyecto
 
@@ -73,11 +86,11 @@ Para ejecutar este proyecto:
 1. Descargar o clonar el repositorio:
    https://github.com/Shirley1260/taller-modulo1.git
 
-3. Abrir la carpeta en Visual Studio Code  
+2. Abrir la carpeta en Visual Studio Code  
 
-4. Abrir el archivo `taller_modulo1.ipynb`  
+3. Abrir el archivo `taller_modulo1.ipynb`  
 
-5. Ejecutar todas las celdas (Restart & Run All)  
+4. Ejecutar todas las celdas (Restart & Run All)  
 
 ---
 
@@ -90,7 +103,7 @@ A partir del análisis realizado se concluye que:
 - La vacunación tiene un impacto importante en la mejora de la calidad de vida.  
 - La clasificación de esperanza de vida permite segmentar los países en niveles comparables.  
 
----
+
 
 ## 🛠 Tecnologías utilizadas
 
