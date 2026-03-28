@@ -84,7 +84,7 @@ El análisis se desarrolló en varias etapas:
 Para ejecutar este proyecto:
 
 1. Descargar o clonar el repositorio:
-   https://github.com/Shirley1260/taller-modulo1.git
+  https://github.com/Shirley1260/Taller_Modulo1
 
 2. Abrir la carpeta en Visual Studio Code  
 
